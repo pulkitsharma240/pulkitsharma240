@@ -57,7 +57,7 @@
 # 🛠️ Languages and Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nodejs,express,mongodb,java,python,git,github,vscode,docker,kubernetes,tensorflow,cpp&perline=8" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nodejs,express,mongodb,java,python,git,github,vscode,docker,kubernetes,tensorflow&perline=8" />
 </p>
 
 <br>
