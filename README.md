@@ -60,13 +60,13 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://www.bookedoutcrm.com/"><img src="assets/bookedout.jpg" width="100%" alt="BookedOut" /></a>
-<h3 align="center">BookedOut</h3>
+<p align="center"><br><b>BookedOut</b></p>
 <p align="center">A CRM for dance studios in Australia. I built it alone for a client in 13 weeks.<br><b>400+ API endpoints, 3,600+ automated tests</b></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=ts,react,nodejs,postgres,redis" height="34" alt="ts, react, nodejs, postgres, redis" /></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://uthao.tensaloom.tech/"><img src="assets/uthao.jpg" width="100%" alt="Uthao" /></a>
-<h3 align="center">Uthao</h3>
+<p align="center"><br><b>Uthao</b></p>
 <p align="center">My AI receptionist, in early access. Type your business name and hear it answer the phone.<br><b>3 voices, ready in about 1 second</b></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=py,js,nodejs,postgres" height="34" alt="py, js, nodejs, postgres" /></p>
 </td>
@@ -74,13 +74,13 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://www.tensaloom.tech/"><img src="assets/tensaloom.jpg" width="100%" alt="Tensaloom" /></a>
-<h3 align="center">Tensaloom</h3>
+<p align="center"><br><b>Tensaloom</b></p>
 <p align="center">My software studio. When one AI model is busy, the next one answers the chat.<br><b>Every enquiry is saved in 2 places</b></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=js,nodejs,postgres,html,css" height="34" alt="js, nodejs, postgres, html, css" /></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://pulkitsharma240.github.io/Personal-Portfolio-Website/"><img src="assets/portfolio.jpg" width="100%" alt="My portfolio" /></a>
-<h3 align="center">My portfolio</h3>
+<p align="center"><br><b>My portfolio</b></p>
 <p align="center">Switch a database or an AI model off, and watch how the system deals with it.<br><b>The steps are the same as in the real code</b></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js" height="34" alt="html, css, js" /></p>
 </td>
