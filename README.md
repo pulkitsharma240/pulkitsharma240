@@ -5,11 +5,11 @@
 <h1 align="center">Hi 👋, I'm Pulkit Sharma</h1>
 
 <h3 align="center">
-  Aspiring Software Engineer | MERN Stack | Java DSA | AI & Data Science Enthusiast
+  Software Engineer | MERN Stack | Java DSA | AI Engineering Enthusiast
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=00F7FF&center=true&vCenter=true&random=false&width=900&lines=Aspiring+Software+Engineer+🚀;MERN+Stack+Developer+💻;Problem+Solver+☕;Exploring+AI+%26+LLMs+🤖" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=00F7FF&center=true&vCenter=true&random=false&width=900&lines=Software+Engineer+🚀;MERN+Stack+Developer+💻;Problem+Solver+☕;Exploring+AI+%26+LLMs+🤖" />
 </p>
 
 <p align="center">
@@ -57,7 +57,7 @@
 # 🛠️ Languages and Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nodejs,express,mongodb,java,python,git,github,vscode,docker,kubernetes,tensorflow&perline=8" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nodejs,express,mongodb,java,python,git,github,vscode,docker,kubernetes,tensorflow,ts&perline=8" />
 </p>
 
 <br>
